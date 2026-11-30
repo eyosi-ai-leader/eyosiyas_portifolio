@@ -58,8 +58,8 @@ Technology:
 - Express.js
 - MySQL
 
-### Church Management System
-A full-stack church management platform designed to bring different ministry and administrative activities into one system.
+### AI-Powered Church Management Platform (not deployed yet): 
+- A complete platform for church life with a public website, member accounts with email verification and Google sign-in, role-based access for admins, pastors, and ministry leaders, announcements with live notifications and email, prayer requests, and an AI assistant.
 
 The system includes:
 - Member management
@@ -78,7 +78,48 @@ Technology:
 - Node.js , express 
 - MySQL
 
+
 The goal is to make church administration more organized while supporting ministry activities through technology.
+
+
+### ARU EvaSUE Fellowship Management Portal (Deployed)
+A full-stack fellowship management platform developed for Arsi University Evangelical Students Union (ARU EvaSUE).
+
+The platform brings four campus fellowships and one General Fellowship together in a centralized digital system. It helps organize fellowship administration, member management, leadership responsibilities, and communication while strengthening collaboration across the university fellowships.
+
+The system includes:
+- Four campus fellowships managed through one centralized platform
+- General Fellowship for university-wide collaboration, unity, and joint activities
+- Member registration and authentication
+- Email OTP verification
+- Forgot-password and password recovery functionality
+- Role-based access control and permissions
+- Fellowship management
+- Department and ministry management
+- Leadership and ministry assignments
+- Fellowship-specific member organization
+- General Fellowship leadership and coordination
+- Cloudinary integration for media uploads
+- AI-powered fellowship support
+
+Technology:
+- Next.js
+- React
+- Tailwind CSS
+- Node.js
+- Express.js
+- REST APIs
+- MySQL (TiDB Cloud)
+- JWT Authentication
+- Cloudinary
+- Gmail API
+- OpenRouter AI Integration
+
+Deployment:
+- Frontend: https://aru-evasu-fellowship.vercel.app/
+- Backend: Railway
+- Database: TiDB Cloud
+- GitHub: https://github.com/eyosi-ai-leader/ARU_Evasu_Fellowship
 
 ### Arsi Technology Club Platform
 A web platform created for the Arsi University technology community.
