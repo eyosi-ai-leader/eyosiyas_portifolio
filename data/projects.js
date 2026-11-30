@@ -4,6 +4,32 @@
 export const projects = [
   {
     id: "DEP-01",
+    title: "ARU EvaSUE: Arsi University Fellowship Management Portal",
+    description:
+      "Full-stack platform connecting four campus fellowships and a General Fellowship, with member registration, role-based access, leadership and ministry management, announcements, email OTP verification, and AI-powered fellowship support.",
+    status: "live",
+    url: "https://aru-evasue-fellowship.vercel.app/",
+    nodes: ["Next.js UI", "Express API", "MySQL (TiDB)", "Fellowship AI"],
+    tags: [
+      "Next.js",
+      "React",
+      "Tailwind",
+      "Node.js",
+      "Express",
+      "MySQL",
+      "JWT",
+      "Cloudinary",
+      "AI",
+    ],
+    logs: [
+      "four fellowships connected",
+      "role-based access enabled",
+      "email OTP verification active",
+      "fellowship AI assistant online",
+    ],
+  },
+  {
+    id: "DEP-02",
     title: "AI-Powered Garage Management System",
     description:
       "Full-stack platform with role-based workflows, an AI chatbot, and repair management.",
@@ -19,7 +45,7 @@ export const projects = [
     ],
   },
   {
-    id: "DEP-02",
+    id: "DEP-03",
     title: "AI-Powered Church Management Platform",
     description:
       "A complete platform for church life: a public website, member accounts with email verification and Google sign-in, role-based access for admins, pastors, and ministry leaders, announcements with live notifications and email, prayer requests, and an AI assistant.",
@@ -34,7 +60,7 @@ export const projects = [
     ],
   },
   {
-    id: "DEP-03",
+    id: "DEP-04",
     title: "Arsi Technology Club Platform",
     description:
       "Events, registrations, and announcements for a growing student tech community.",
@@ -49,50 +75,4 @@ export const projects = [
       "assistant online",
     ],
   },
- 
-{
-  id: "DEP-04",
-  title: "ARU EvaSUE: Arsi University Fellowship Management Portal",
-  description:
-    "A full-stack digital management platform developed for Arsi University Evangelical Students Union (ARU EvaSUE). The platform connects and manages four campus fellowships and one General Fellowship through a centralized system. It provides member registration, authentication, role-based access control, fellowship leadership management, department and ministry management, announcements, email OTP verification, password recovery, and AI-powered fellowship support. The General Fellowship brings together leaders and members from all four campus fellowships to strengthen unity, collaboration, and joint spiritual activities.",
-  status: "deployed",
-  nodes: [
-    "Next.js Frontend",
-    "Express.js REST API",
-    "Node.js Backend",
-    "MySQL (TiDB Cloud)",
-    "Cloudinary",
-    "Vercel & Railway",
-  ],
-  tags: [
-    "JavaScript",
-    "Next.js",
-    "React",
-    "Tailwind CSS",
-    "Node.js",
-    "Express.js",
-    "MySQL",
-    "TiDB Cloud",
-    "REST API",
-    "JWT Authentication",
-    "Role-Based Access Control",
-    "Cloudinary",
-    "Email OTP Verification",
-    "AI Integration",
-    "Full-Stack Development",
-  ],
-  logs: [
-    "four campus fellowships integrated into one management platform",
-    "General Fellowship established for university-wide collaboration",
-    "member registration and authentication implemented",
-    "role-based access control and permissions configured",
-    "fellowship and department management integrated",
-    "leadership and ministry assignment features implemented",
-    "email OTP verification and password recovery implemented",
-    "Cloudinary media upload integration configured",
-    "AI-powered fellowship support integrated",
-    "frontend deployed on Vercel and backend on Railway",
-  ],
-},
-
 ];
