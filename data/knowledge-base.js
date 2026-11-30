@@ -41,6 +41,15 @@ He is particularly interested in building modern web applications, AI-assisted s
 
 ## SOFTWARE PROJECTS
 
+## PROJECT OVERVIEW
+- Eyosiyas has shipped four main projects, in this order:
+  1. ARU EvaSUE Fellowship Management Portal (live): https://aru-evasue-fellowship.vercel.app/
+  2. AI-Powered Garage Management System (live): https://asela-garage-management.netlify.app/
+  3. AI-Powered Church Management Platform (not deployed yet)
+  4. Arsi Technology Club Platform (live): https://arutechclub.netlify.app/
+- The Netflix Clone and the personal portfolio are smaller practice projects, not main projects.
+- When asked about his projects, always mention the ARU EvaSUE Fellowship Management Portal first.
+
 ### AI-Powered Garage Management System
 A full-stack garage management platform designed to support real-world vehicle service workflows.
 
