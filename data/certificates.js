@@ -2,17 +2,17 @@
 // Put the image files in public/certificates/ and match the file names below
 // (use your real names and extensions: .jpg, .png, .webp).
 export const certificates = [
-  // {
-  //   id: "CERT-01",
-  //   type: "technical",
-  //   title: "Full Stack Web Development (MERN)",
-  //   issuer: "Evangadi Inc",
-  //   date: "December 23, 2024",
-  //   description:
-  //     "Certificate of completion for the Full Stack Web Development (MERN) program.",
-  //   tags: ["MongoDB", "Express", "React", "Node.js"],
-  //   image: "/certificates/evangadi-mern.jpg",
-  // },
+  {
+    id: "CERT-01",
+    type: "technical",
+    title: "Full Stack Web Development (MERN)",
+    issuer: "Evangadi Inc",
+    date: "December 23, 2024",
+    description:
+      "Certificate of completion for the Full Stack Web Development (MERN) program.",
+    tags: ["MongoDB", "Express", "React", "Node.js"],
+    // image: "/certificates/evangadi-mern.jpg",
+  },
   {
     id: "CERT-02",
     type: "technical",
