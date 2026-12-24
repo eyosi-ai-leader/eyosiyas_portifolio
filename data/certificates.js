@@ -11,7 +11,7 @@ export const certificates = [
     description:
       "Certificate of completion for the Full Stack Web Development (MERN) program.",
     tags: ["MongoDB", "Express", "React", "Node.js"],
-    // image: "/certificates/evangadi-mern.jpg",
+    image: "/certificates/evangadi-mern.jpg",
   },
   {
     id: "CERT-02",
